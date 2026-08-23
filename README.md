@@ -27,6 +27,6 @@ I'm an MCA graduate interested in software development and building practical ap
 
 ### 📫 Contact
 
-Email: [Your professional email]
+Email: tarunrangad9988@gmail.com
 
-LinkedIn: [Your LinkedIn profile]
+LinkedIn: 
